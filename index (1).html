@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Water Matters: Interactive Learning</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Saving Water 💧</h1>
+    <nav>
+      <button class="tablink active" data-tab="definition">Definition</button>
+      <button class="tablink" data-tab="causes">Causes</button>
+      <button class="tablink" data-tab="effects">Effects</button>
+      <button class="tablink" data-tab="solutions">Solutions</button>
+      <button class="tablink" data-tab="game">Game</button>
+      <button class="tablink" data-tab="quiz">Quiz</button>
+    </nav>
+  </header>
+  <main>
+    <!-- ... existing tabcontent sections ... -->
+
+    <section id="game" class="tabcontent">
+      <h2>Game: Save the Water Drops!</h2>
+      <p>Click the water drops 💧 before they reach the waste bin! How many can you save in 20 seconds?</p>
+      <div id="water-game-area"></div>
+      <div id="water-game-score"></div>
+      <button id="start-water-game">Start Game</button>
+    </section>
+
+    <section id="quiz" class="tabcontent">
+      <h2>Water Saving Quiz</h2>
+      <form id="quizForm">
+        <div class="quiz-question" id="question1">
+          <p>1. Which activity saves more water?</p>
+          <label><input type="radio" name="q1" value="a"> Taking a short shower</label><br>
+          <label><input type="radio" name="q1" value="b"> Leaving the tap running</label>
+        </div>
+        <div class="quiz-question" id="question2">
+          <p>2. True or False: Plants need water to grow.</p>
+          <label><input type="radio" name="q2" value="true"> True</label>
+          <label><input type="radio" name="q2" value="false"> False</label>
+        </div>
+        <div class="quiz-question" id="question3">
+          <p>3. What should you do with leaking taps?</p>
+          <label><input type="radio" name="q3" value="fix"> Fix them</label><br>
+          <label><input type="radio" name="q3" value="ignore"> Ignore them</label>
+        </div>
+        <button type="submit">Submit Answers</button>
+      </form>
+      <div id="quizResult"></div>
+    </section>
+  </main>
+
+  <footer>
+    <section id="feedback">
+      <h2>💡 Share Your Thoughts</h2>
+      <form id="feedbackForm">
+        <label for="userFeedback">What solutions or ideas do you have?</label>
+        <textarea id="userFeedback" name="feedback" rows="3" required></textarea>
+        <button type="submit">Send</button>
+      </form>
+      <div id="feedbackMessage"></div>
+    </section>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

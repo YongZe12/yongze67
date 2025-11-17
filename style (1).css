@@ -1,0 +1,54 @@
+/* Add to the bottom of your CSS file */
+
+#water-game-area {
+  position: relative;
+  width: 320px;
+  height: 260px;
+  margin: 16px auto;
+  background: #e5f3fb;
+  border: 2px solid #44a1e0;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 2px 6px #44a1e06b;
+}
+
+.water-drop {
+  position: absolute;
+  font-size: 2rem;
+  cursor: pointer;
+  user-select: none;
+  transition: transform 0.1s;
+}
+.water-drop:active {
+  transform: scale(1.2);
+}
+
+#water-game-score {
+  font-weight: bold;
+  margin-bottom: 8px;
+  color: #1a72b0;
+}
+
+#start-water-game {
+  padding: 0.4rem 1.2rem;
+  border-radius: 22px;
+  border: none;
+  background: #44a1e0;
+  color: #fff;
+  font-weight: bold;
+  cursor: pointer;
+  margin-bottom: 0.6rem;
+  font-size: 1rem;
+  margin-top: 0.2rem;
+  box-shadow: 0 2px 6px #44a1e06b;
+}
+
+.quiz-question {
+  margin-bottom: 1.1rem;
+}
+
+#quizResult {
+  color: #1a72b0;
+  font-weight: bold;
+  margin-top: 1rem;
+}
